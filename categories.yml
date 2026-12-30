@@ -9,12 +9,35 @@ default_category: 其他
 
 # 分类规则：从上到下依次匹配，命中即停止（越靠前优先级越高）
 #   repos:    精确指定 owner/repo（优先级最高，适合放错分类的特例）
-#   keywords: 在「仓库名 + 简介 + topics」中做关键词匹配，英文按词边界匹配
+#   keywords: 在「仓库名 + 简介 + topics」中做关键词匹配，英文按词边界匹配，中文按子串匹配
 #   languages: 匹配仓库主语言
 categories:
-  - name: AI / LLM
-    keywords: [ai, llm, llms, gpt, chatgpt, agent, agents, rag, prompt, openai, claude, gemini, deepseek, ollama, stable-diffusion, diffusion, transformer, embedding, mcp, chatbot, generative]
+  # ===== AI 细分 =====
+  - name: AI 编程
+    keywords: [coding, code, codebase, codex, copilot, cursor, claude-code, ide, commit, refactor, dev-agent, openhands, cline, roo-code, swe-agent, 编程, 代码]
 
+  - name: Agent / 自动化
+    keywords: [agent, agents, agentic, mcp, harness, automation, autonomous, browser, rpa, computer-use, swarm, workflow, 智能体]
+
+  - name: RAG / 知识库
+    keywords: [rag, knowledge, wiki, embedding, embeddings, vector, memory, second-brain, doc-chat, chatchat, 知识库]
+
+  - name: 图像 / 视频 / 语音
+    keywords: [image, video, voice, tts, asr, speech, music, audio, diffusion, stable-diffusion, draw, painting, poster, photo, face, subtitle, dubbing, film, animation, manga, comic, swap, inpainting, 视频, 图像, 绘画, 语音, 音乐, 换脸]
+
+  - name: 文档 / 翻译 / OCR
+    keywords: [ocr, pdf, document, epub, translate, translation, translator, markitdown, docling, 翻译, 文档, 识别]
+
+  - name: 论文 / 学习 / Prompt
+    keywords: [paper, papers, arxiv, research, science, scientist, news, digest, radar, feed, rss, tutor, exam, education, prompt, prompts, 论文, 资讯, 新闻]
+
+  - name: AI 客户端 / 助手
+    keywords: [chat, chatbot, assistant, companion, chatgpt, desktop, pet, 助手, 对话]
+
+  - name: AI / LLM 工具
+    keywords: [ai, llm, llms, gpt, openai, claude, gemini, deepseek, ollama, transformer, inference, fine-tune, finetune, generative]
+
+  # ===== 通用 =====
   - name: 学习 / 教程
     keywords: [tutorial, course, awesome, interview, handbook, cheatsheet, roadmap, book, notes, learning, guide]
 
@@ -22,17 +45,17 @@ categories:
     keywords: [k8s, kubernetes, docker, nginx, redis, postgres, mysql, devops, deploy, deployment, database, sql, ci, cd, monitoring]
 
   - name: 设计 / 多媒体
-    keywords: [image, images, video, audio, design, icon, icons, font, figma, photo, drawing, music, player, animation, subtitle, ocr]
+    keywords: [design, icon, icons, font, figma, ui, ux, logo, canva, psd, 图标, 设计]
 
   - name: 工具 / 效率
-    keywords: [cli, tool, tools, utility, launcher, screenshot, markdown, editor, terminal, plugin, extension, workflow, git]
+    keywords: [cli, tool, tools, utility, launcher, screenshot, markdown, editor, terminal, plugin, extension, git]
 
   - name: 前端 / Web
     keywords: [frontend, css, vue, vuejs, react, nextjs, nuxt, tailwind, webpack, vite, html, javascript]
     languages: [JavaScript, TypeScript, Vue]
 
   - name: 移动端 / 客户端
-    keywords: [android, ios, flutter, electron, tauri, desktop, mobile]
+    keywords: [android, ios, flutter, electron, tauri, mobile]
     languages: [Swift, Objective-C, Dart]
 
   - name: Python / 数据
