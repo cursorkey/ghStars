@@ -129,10 +129,9 @@ def build_readme(owner: str, groups: dict) -> str:
     for name in names:
         lines.append(f"## {name}")
         lines.append("")
-        lines.append("| 项目 | 描述 | 最后更新 |")
-        lines.append("| --- | --- | --- |")
         for r in sorted(groups[name], key=lambda x: x["updated"], reverse=True):
-            lines.append(f"| [{r['full_name']}]({r['url']}) | {r['desc']} | {r['updated']} |")
+            desc = f"：{r['desc']}" if r["desc"] else ""
+            lines.append(f"- [{r['full_name']}]({r['url']}){desc} · 最后更新 {r['updated']}")
         lines.append("")
     return "\n".join(lines)
 
