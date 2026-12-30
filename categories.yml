@@ -1,0 +1,44 @@
+# GitHub 用户名（在 Actions 中会自动使用仓库所有者，本地运行时也可在此指定）
+username: "cursorkey"
+
+# 是否包含 fork 来的仓库
+include_forks: false
+
+# 未命中任何规则时的分组名
+default_category: 其他
+
+# 分类规则：从上到下依次匹配，命中即停止（越靠前优先级越高）
+#   repos:    精确指定 owner/repo（优先级最高，适合放错分类的特例）
+#   keywords: 在「仓库名 + 简介 + topics」中做关键词匹配，英文按词边界匹配
+#   languages: 匹配仓库主语言
+categories:
+  - name: AI / LLM
+    keywords: [ai, llm, llms, gpt, chatgpt, agent, agents, rag, prompt, openai, claude, gemini, deepseek, ollama, stable-diffusion, diffusion, transformer, embedding, mcp, chatbot, generative]
+
+  - name: 学习 / 教程
+    keywords: [tutorial, course, awesome, interview, handbook, cheatsheet, roadmap, book, notes, learning, guide]
+
+  - name: 数据库 / 运维
+    keywords: [k8s, kubernetes, docker, nginx, redis, postgres, mysql, devops, deploy, deployment, database, sql, ci, cd, monitoring]
+
+  - name: 设计 / 多媒体
+    keywords: [image, images, video, audio, design, icon, icons, font, figma, photo, drawing, music, player, animation, subtitle, ocr]
+
+  - name: 工具 / 效率
+    keywords: [cli, tool, tools, utility, launcher, screenshot, markdown, editor, terminal, plugin, extension, workflow, git]
+
+  - name: 前端 / Web
+    keywords: [frontend, css, vue, vuejs, react, nextjs, nuxt, tailwind, webpack, vite, html, javascript]
+    languages: [JavaScript, TypeScript, Vue]
+
+  - name: 移动端 / 客户端
+    keywords: [android, ios, flutter, electron, tauri, desktop, mobile]
+    languages: [Swift, Objective-C, Dart]
+
+  - name: Python / 数据
+    keywords: [crawler, spider, scraping, pandas, jupyter, notebook, visualization, dataset]
+    languages: [Python]
+
+  - name: 后端 / 服务端
+    keywords: [backend, gateway, microservice, api-server, grpc, server, proxy, self-hosted]
+    languages: [Go, Java, Rust, C#, Kotlin, PHP, Ruby]

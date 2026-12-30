@@ -1,0 +1,44 @@
+name: Update star catalog
+
+on:
+  schedule:
+    - cron: "30 21 * * *"   # UTC 21:30 = 北京时间每天 05:30
+  workflow_dispatch: {}      # 允许在 Actions 页面手动触发，方便测试
+
+permissions:
+  contents: write            # 允许 bot 提交生成的 README.md
+
+concurrency:
+  group: update-stars
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: pip install pyyaml
+
+      - name: Generate catalog
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          STARRED_OWNER: ${{ github.repository_owner }}
+        run: python scripts/generate.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if git diff --cached --quiet; then
+            echo "No changes, skip commit"
+          else
+            git commit -m "chore: update star catalog [skip ci]"
+            git push
+          fi
