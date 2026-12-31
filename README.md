@@ -1,6 +1,6 @@
 # ⭐ cursorkey 的 GitHub Stars 分类目录
 
-> 共 **827** 个项目 · 由 GitHub Actions 每日自动更新 · 更新于 2026-12-30 23:50（UTC+8）
+> 共 **827** 个项目 · 由 GitHub Actions 每日自动更新 · 更新于 2026-12-31 09:49（UTC+8）
 
 ## 目录
 
@@ -24,6 +24,18 @@
 
 ## AI 编程
 
+- [Oleafly/Oleafly](https://github.com/Oleafly/Oleafly)：LaTeX, Typst, Quarto, Calpin and Markdown editor with live collaboration and AI agents. Open-source Scientific Research Writing IDE and Overleaf alternative for Mac, Windows, Linux and Web. · 最后更新 2026-12-31
+- [charmbracelet/crush](https://github.com/charmbracelet/crush)：Glamourous agentic coding for all 💘 · 最后更新 2026-12-31
+- [Juwan-Hwang/Zephyr](https://github.com/Juwan-Hwang/Zephyr)：Zephyr: A modern, lightweight, and secure Mihomo / Clash Meta GUI client built with Tauri and Rust. · 最后更新 2026-12-31
+- [nexu-io/open-design](https://github.com/nexu-io/open-design)：The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace. · 最后更新 2026-12-31
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)：Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen. · 最后更新 2026-12-31
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)：The agent that grows with you · 最后更新 2026-12-31
+- [gastownhall/beads](https://github.com/gastownhall/beads)：Beads - A memory upgrade for your coding agent · 最后更新 2026-12-31
+- [anomalyco/opencode](https://github.com/anomalyco/opencode)：The open source coding agent. · 最后更新 2026-12-31
+- [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode)：Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent. · 最后更新 2026-12-31
+- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)：🙌 OpenHands: AI-Driven Development · 最后更新 2026-12-31
+- [kortix-ai/CompanyOS](https://github.com/kortix-ai/CompanyOS)：Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours. · 最后更新 2026-12-31
+- [n8n-io/n8n](https://github.com/n8n-io/n8n)：Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. · 最后更新 2026-12-31
 - [blader/humanizer](https://github.com/blader/humanizer)：Agent skill that removes signs of AI-generated writing from text · 最后更新 2026-12-30
 - [rokartur/rscode](https://github.com/rokartur/rscode)：Visual Studio Code, rebuilt in Rust · 最后更新 2026-12-30
 - [mikutyan4/P-Accept](https://github.com/mikutyan4/P-Accept)：Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill. · 最后更新 2026-12-30
@@ -31,47 +43,37 @@
 - [zubair-trabzada/geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude)：GEO-first SEO skill for Claude Code. Comprehensive AI search optimization for any website — citability scoring, AI crawler analysis, brand authority, schema markup, platform-specific optimization, and PDF reports.  If you want learn how to sell this to real businesses, check out the skool community · 最后更新 2026-12-30
 - [Firefly-0423/Firefly-Agent](https://github.com/Firefly-0423/Firefly-Agent)：✨ An open-source Windows desktop AI companion & agent based on Firefly \| 一款开源、基于流萤开发的 Windows 桌面 AI 伴侣与智能体 · 最后更新 2026-12-30
 - [ruvnet/ruflo](https://github.com/ruvnet/ruflo)：🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated · 最后更新 2026-12-30
-- [Oleafly/Oleafly](https://github.com/Oleafly/Oleafly)：LaTeX, Typst, Quarto, Calpin and Markdown editor with live collaboration and AI agents. Open-source Scientific Research Writing IDE and Overleaf alternative for Mac, Windows, Linux and Web. · 最后更新 2026-12-30
 - [MarketSquare/robotframework-robocop](https://github.com/MarketSquare/robotframework-robocop)：Tool for static code analysis and formatting of Robot Framework language · 最后更新 2026-12-30
 - [tt-a1i/archify](https://github.com/tt-a1i/archify)：Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. · 最后更新 2026-12-30
-- [charmbracelet/crush](https://github.com/charmbracelet/crush)：Glamourous agentic coding for all 💘 · 最后更新 2026-12-30
 - [DaiOwen/ai-pulse](https://github.com/DaiOwen/ai-pulse)：AI-powered daily AI news digest for developers. 30+ sources, 7 dimensions, 3x daily updates. Claude Code native, zero deps. · 最后更新 2026-12-30
 - [openai/codex-security](https://github.com/openai/codex-security)：OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security · 最后更新 2026-12-30
 - [alibaba/open-code-review](https://github.com/alibaba/open-code-review)：Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. · 最后更新 2026-12-30
-- [Juwan-Hwang/Zephyr](https://github.com/Juwan-Hwang/Zephyr)：Zephyr: A modern, lightweight, and secure Mihomo / Clash Meta GUI client built with Tauri and Rust. · 最后更新 2026-12-30
 - [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)：Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. · 最后更新 2026-12-30
-- [nexu-io/open-design](https://github.com/nexu-io/open-design)：The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace. · 最后更新 2026-12-30
-- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)：Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen. · 最后更新 2026-12-30
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)：The agent that grows with you · 最后更新 2026-12-30
+- [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)：Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives. · 最后更新 2026-12-30
+- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)：Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store. · 最后更新 2026-12-30
 - [openBitFun/OpenBitFun](https://github.com/openBitFun/OpenBitFun)：OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application. It pairs the depth of a Code Agent with open, general-purpose capabilities for work beyond software development. · 最后更新 2026-12-30
-- [gastownhall/beads](https://github.com/gastownhall/beads)：Beads - A memory upgrade for your coding agent · 最后更新 2026-12-30
 - [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw)：Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. · 最后更新 2026-12-30
 - [usestrix/strix](https://github.com/usestrix/strix)：Open-source AI penetration testing tool to find and fix your app’s vulnerabilities. · 最后更新 2026-12-30
-- [anomalyco/opencode](https://github.com/anomalyco/opencode)：The open source coding agent. · 最后更新 2026-12-30
 - [keploy/keploy](https://github.com/keploy/keploy)：Open-source platform for creating safe, isolated production sandboxes for API, integration, and E2E testing. · 最后更新 2026-12-30
 - [nocodb/nocodb](https://github.com/nocodb/nocodb)：🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative · 最后更新 2026-12-30
 - [coleam00/Archon](https://github.com/coleam00/Archon)：The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable. · 最后更新 2026-12-30
 - [kovidgoyal/calibre](https://github.com/kovidgoyal/calibre)：The official source code repository for the calibre ebook manager · 最后更新 2026-12-30
-- [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode)：Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent. · 最后更新 2026-12-30
 - [rowboatlabs/rowboat](https://github.com/rowboatlabs/rowboat)：Your agent team, in one group chat. · 最后更新 2026-12-30
-- [kortix-ai/CompanyOS](https://github.com/kortix-ai/CompanyOS)：Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours. · 最后更新 2026-12-30
-- [n8n-io/n8n](https://github.com/n8n-io/n8n)：Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. · 最后更新 2026-12-30
 - [phodal/auto-dev](https://github.com/phodal/auto-dev)：🧙‍AutoDev: the Multi-Agent coding development platform built on Kotlin Multiplatform. · 最后更新 2026-12-30
 - [chatboxai/chatbox](https://github.com/chatboxai/chatbox)：Powerful AI Client · 最后更新 2026-12-30
+- [cline/cline](https://github.com/cline/cline)：Autonomous coding agent as an SDK, IDE extension, or CLI assistant. · 最后更新 2026-12-30
 - [doocs/leetcode](https://github.com/doocs/leetcode)：🔥LeetCode solutions in any programming language \| 多种编程语言实现 LeetCode、《剑指 Offer（第 2 版）》、《程序员面试金典（第 6 版）》题解 · 最后更新 2026-12-30
 - [kestra-io/kestra](https://github.com/kestra-io/kestra)：Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions. · 最后更新 2026-12-30
 - [erupts/erupt](https://github.com/erupts/erupt)：Make the model your single source of truth. Erupt is a model-driven engine for enterprise apps: UI, REST APIs, RBAC, data and AI agents are built from one model at runtime — no codegen, no frontend. Java/Kotlin on Spring Boot, Solon, Quarkus & more; SDKs for Python, Go, TypeScript and 6 other languages. · 最后更新 2026-12-30
+- [mindskip/xzs-mysql](https://github.com/mindskip/xzs-mysql)：学之思开源考试系统是一款 java + vue 的前后端分离的考试系统。主要优点是开发、部署简单快捷、界面设计友好、代码结构清晰。支持web端和微信小程序，能覆盖到pc机和手机等设备。 支持多种部署方式：集成部署、前后端分离部署、docker部署。 · 最后更新 2026-12-30
 - [GraphiteEditor/Graphite](https://github.com/GraphiteEditor/Graphite)：Community-built comprehensive 2D content creation appplication for graphic design, digital art, and interactive real-time motion graphics powered by a node-based procedural graphics engine · 最后更新 2026-12-30
 - [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)：AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export. · 最后更新 2026-12-29
 - [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. · 最后更新 2026-12-29
 - [KnifeLemon/Droidline](https://github.com/KnifeLemon/Droidline)：Android automation from code. Test your apps on real phones, script the tasks you repeat, run a shelf of phones, or let an AI agent use one, from Python, Node.js, the CLI, HTTP or Appium clients. No ADB, no USB cable, no root. · 最后更新 2026-12-29
 - [XiaomiMiMo/MiMo-Code](https://github.com/XiaomiMiMo/MiMo-Code)：MiMo Code: Where Models and Agents Co-Evolve · 最后更新 2026-12-29
-- [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)：Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives. · 最后更新 2026-12-29
-- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)：Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store. · 最后更新 2026-12-29
 - [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)：OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required. · 最后更新 2026-12-29
 - [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. · 最后更新 2026-12-29
 - [lintsinghua/DeepAudit](https://github.com/lintsinghua/DeepAudit)：DeepAudit：人人拥有的 AI 黑客战队，让漏洞挖掘触手可及。小白一键部署运行，自主协作审计 + 自动化沙箱 PoC 验证。支持 Ollama 私有部署 ，一键生成报告。支持中转站。​让安全不再昂贵，让审计不再复杂。Your AI hacker squad, putting vulnerability hunting within everyone's reach. One-click deployment for beginners, autonomous multi-agent auditing, and automated sandbox PoC verification.  · 最后更新 2026-12-29
-- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)：🙌 OpenHands: AI-Driven Development · 最后更新 2026-12-29
 - [getmaxun/maxun](https://github.com/getmaxun/maxun)：Turn any website into a structured API. Extract, automate, search and monitor the web. · 最后更新 2026-12-29
 - [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo)：Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 8 optional extensions for live SEO data. · 最后更新 2026-12-28
 - [l0K1ngg/how-to-train-your-gpt-zh](https://github.com/l0K1ngg/how-to-train-your-gpt-zh)：How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释 · 最后更新 2026-12-28
@@ -79,7 +81,6 @@
 - [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage)：Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering. · 最后更新 2026-12-28
 - [browser-use/browser-harness](https://github.com/browser-use/browser-harness)：Let Claude Code, Codex or Cursor use your real Chrome, logged in as you. One prompt to set up. Open source, MIT. · 最后更新 2026-12-28
 - [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)：Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. · 最后更新 2026-12-28
-- [mindskip/xzs-mysql](https://github.com/mindskip/xzs-mysql)：学之思开源考试系统是一款 java + vue 的前后端分离的考试系统。主要优点是开发、部署简单快捷、界面设计友好、代码结构清晰。支持web端和微信小程序，能覆盖到pc机和手机等设备。 支持多种部署方式：集成部署、前后端分离部署、docker部署。 · 最后更新 2026-12-28
 - [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)：Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection. · 最后更新 2026-12-27
 - [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything)：Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more. · 最后更新 2026-12-27
 - [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)：Cinematic launch films and motion design from code, directed by your coding agent. · 最后更新 2026-12-26
@@ -90,7 +91,6 @@
 - [apitable/apitable](https://github.com/apitable/apitable)：🚀🎉📚 APITable, an API-oriented low-code platform for building collaborative apps and better than all other Airtable open-source alternatives.  · 最后更新 2026-12-25
 - [AsyncFuncAI/deepwiki-open](https://github.com/AsyncFuncAI/deepwiki-open)：Open Source DeepWiki: AI-Powered Wiki Generator for GitHub/Gitlab/Bitbucket Repositories. Join the discord: https://discord.gg/gMwThUMeme · 最后更新 2026-12-24
 - [refly-ai/refly](https://github.com/refly-ai/refly)：The first open-source agent skills builder. Define skills by vibe workflow, run on Claude Code, Cursor, Codex & more. Build Clawdbot 🦞· APIs for Lovable · Bots for Slack & Lark/Feishu · Skills are infrastructure, not prompts. · 最后更新 2026-12-23
-- [cline/cline](https://github.com/cline/cline)：Autonomous coding agent as an SDK, IDE extension, or CLI assistant. · 最后更新 2026-12-23
 - [BubbleBrainBB/BB-Video](https://github.com/BubbleBrainBB/BB-Video)：An agent skill that makes videos in pure code — narrated explainers and product promos in 47 visual styles (whiteboard, ink-wash, shadow puppets, pixel art, isometric worlds, movie trailers, manga, animated maps, Swiss kinetic type, blueprints, paper collage, Bayeux tapestry, pencil tests, rubber-hose cartoons, footage supercuts…), 16:9 and 9:16. · 最后更新 2026-12-22
 - [Chachamaru127/claude-code-harness](https://github.com/Chachamaru127/claude-code-harness)：Claude Code Dedicated Development Harness - Achieving High-Quality Development Through an Autonomous Plan→Work→Review Cycle · 最后更新 2026-12-21
 - [SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent)：SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecurity or competitive coding challenges. [NeurIPS 2024]  · 最后更新 2026-12-21
@@ -176,68 +176,69 @@
 
 ## Agent / 自动化
 
-- [e2e-inc/e2e](https://github.com/e2e-inc/e2e)：e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locators, plain-language steps, or mix both in one test. · 最后更新 2026-12-30
+- [e2e-inc/e2e](https://github.com/e2e-inc/e2e)：e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locators, plain-language steps, or mix both in one test. · 最后更新 2026-12-31
+- [sao-coding/locus](https://github.com/sao-coding/locus)：A fast, smooth database client for Windows. Built with Rust and GPUI. · 最后更新 2026-12-31
+- [opendatalab/MinerU](https://github.com/opendatalab/MinerU)：Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. · 最后更新 2026-12-31
+- [garrytan/gbrain](https://github.com/garrytan/gbrain)：Garry's Opinionated OpenClaw/Hermes Agent Brain · 最后更新 2026-12-31
+- [iflytek/skillhub](https://github.com/iflytek/skillhub)：Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy   on-premise with Docker or Kubernetes. · 最后更新 2026-12-31
+- [Thysrael/Horizon](https://github.com/Thysrael/Horizon)：📡 Your personal AI news radar. Less noise, more signal. \| 用 AI 构建你专属的新闻雷达 · 最后更新 2026-12-31
+- [HKUDS/nanobot](https://github.com/HKUDS/nanobot)：Your lightweight open-source personal agent. · 最后更新 2026-12-31
+- [1Panel-dev/CordysCRM](https://github.com/1Panel-dev/CordysCRM)：🔥 Cordys 是由飞致云匠心打造的新一代的开源 AI CRM 系统，深度融合信息化、数字化与智能化能力，支持私有化部署，全面保障企业数据安全与主权。 · 最后更新 2026-12-31
+- [supermemoryai/supermemory](https://github.com/supermemoryai/supermemory)：Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era. · 最后更新 2026-12-31
+- [bytedance/deer-flow](https://github.com/bytedance/deer-flow)：An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours. · 最后更新 2026-12-31
+- [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan)：An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作 · 最后更新 2026-12-31
+- [comet-ml/opik](https://github.com/comet-ml/opik)：Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards. · 最后更新 2026-12-31
+- [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector)：Deterministic testing tools for MCP servers · 最后更新 2026-12-31
+- [docmost/docmost](https://github.com/docmost/docmost)：Docmost is an open-source collaborative wiki and documentation software. It is an open-source alternative to Confluence and Notion. · 最后更新 2026-12-31
+- [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research)： ~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all local and cloud LLMs (llama.cpp, Ollama, Google, ...). 10+ search engines - arXiv, PubMed, your private documents. Everything Local & Encrypted. · 最后更新 2026-12-31
+- [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)：Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience  · 最后更新 2026-12-31
+- [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)：Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use. · 最后更新 2026-12-31
+- [PDFMathTranslate/PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate)：[EMNLP 2025 Demo] PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/MCP/Docker/Zotero · 最后更新 2026-12-31
+- [SVG-Edit/svgedit](https://github.com/SVG-Edit/svgedit)：Powerful SVG-Editor for your browser · 最后更新 2026-12-31
+- [langflow-ai/langflow](https://github.com/langflow-ai/langflow)：Langflow is a powerful tool for building and deploying AI-powered agents and workflows. · 最后更新 2026-12-31
+- [microsoft/playwright](https://github.com/microsoft/playwright)：Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.  · 最后更新 2026-12-31
 - [aliyun/ai-agent-handbook](https://github.com/aliyun/ai-agent-handbook)：A practical guide to building enterprise AI agents across their full lifecycle. · 最后更新 2026-12-30
 - [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app)：短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow. · 最后更新 2026-12-30
 - [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)：Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. · 最后更新 2026-12-30
-- [sao-coding/locus](https://github.com/sao-coding/locus)：A fast, smooth database client for Windows. Built with Rust and GPUI. · 最后更新 2026-12-30
 - [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market)：The plugin market inside DeepSeek Harness — browse, search, one-click install · DSH 可视化插件市场 · 最后更新 2026-12-30
 - [wzc520pyfm/gen-ai-pose-image](https://github.com/wzc520pyfm/gen-ai-pose-image)：澜姿：从姿势线稿和衣装集给社区鲸鱼娘大肥鱼模特出图，调整姿势加变装，也可装进 DeepSeek Harness。Lanpose generates images of the community whale-girl Dafeiyu from pose sketches and costumes, and installs into DeepSeek Harness. · 最后更新 2026-12-30
 - [ZWD11/house-plan-designer](https://github.com/ZWD11/house-plan-designer)：一张户型图，一句话，Agent 就把它还原成可 2D/3D 直接设计的装修设计器网页（单文件 HTML，离线可用）。适用于任何支持 Skill 的 Agent｜注：要想达到满血效果不推荐使用诸如豆包等大模型 · 最后更新 2026-12-30
 - [shaongitbd/doory](https://github.com/shaongitbd/doory)：Open source canva alternative · 最后更新 2026-12-30
 - [every-app/open-seo](https://github.com/every-app/open-seo)：Open source alternative to Semrush and Ahrefs · 最后更新 2026-12-30
-- [opendatalab/MinerU](https://github.com/opendatalab/MinerU)：Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. · 最后更新 2026-12-30
 - [tianma-if/edgeever](https://github.com/tianma-if/edgeever)：AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform sync, rich notes (tables, whiteboards, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker. · 最后更新 2026-12-30
 - [microsoft/flint-chart](https://github.com/microsoft/flint-chart)：🪄 Flint is a visualization language that lets AI agents reliably create expressive, good-looking charts from simple, human-editable chart specs. · 最后更新 2026-12-30
 - [ahpxex/read-aware](https://github.com/ahpxex/read-aware)：ReadAware = modern Calibre + elegant reader + extensible reading agent · 最后更新 2026-12-30
 - [Tencent/WeKnora](https://github.com/Tencent/WeKnora)：Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki. · 最后更新 2026-12-30
 - [OpenBMB/PilotDeck](https://github.com/OpenBMB/PilotDeck)：Task-oriented AI Agent productivity platform · 最后更新 2026-12-30
-- [wiltodelta/remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks)：Remove visible and invisible AI watermarks from images and video, clean supported audio watermarks, and strip AI provenance metadata. Python library, CLI, and agent skill for SynthID, C2PA, and other AI marks. By Victor Kuznetsov. · 最后更新 2026-12-30
+- [wiltodelta/remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks)：Remove visible and invisible AI watermarks from images, video, audio, text, and SVG, and strip AI provenance metadata. CLI, Python library, MCP server, and agent skill for SynthID, C2PA, and more. By Victor Kuznetsov. · 最后更新 2026-12-30
 - [chengzuopeng/stock-sdk](https://github.com/chengzuopeng/stock-sdk)：为前端设计的无需 Python、无需后端服务、零依赖的获取股票数据 JavaScript SDK。 · 最后更新 2026-12-30
 - [arcsin1/oh-my-ppt](https://github.com/arcsin1/oh-my-ppt)：Describe what you need — a presentation, lesson, or story — and let the AI build clean, beautiful HTML slides for you. Local-first. Works offline. Works for you. · 最后更新 2026-12-30
-- [garrytan/gbrain](https://github.com/garrytan/gbrain)：Garry's Opinionated OpenClaw/Hermes Agent Brain · 最后更新 2026-12-30
 - [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master)：AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He · 最后更新 2026-12-30
-- [iflytek/skillhub](https://github.com/iflytek/skillhub)：Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy   on-premise with Docker or Kubernetes. · 最后更新 2026-12-30
 - [ArcReel/ArcReel](https://github.com/ArcReel/ArcReel)：Agent 驱动的开源 AI 视频创作工作台：将小说、剧本、商品素材或一句灵感转化为角色一致、过程可控、可继续编辑的视频与剪映草稿 \| Agent-driven, open-source AI video creation workspace · 最后更新 2026-12-30
-- [Thysrael/Horizon](https://github.com/Thysrael/Horizon)：📡 Your personal AI news radar. Less noise, more signal. \| 用 AI 构建你专属的新闻雷达 · 最后更新 2026-12-30
 - [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw)：Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities. · 最后更新 2026-12-30
-- [HKUDS/nanobot](https://github.com/HKUDS/nanobot)：Your lightweight open-source personal agent. · 最后更新 2026-12-30
 - [lakernote/easy-postman](https://github.com/lakernote/easy-postman)：An open-source API debugging and stress testing tool inspired by Postman and a simplified JMeter, optimized for developers with a clean UI and powerful features. · 最后更新 2026-12-30
 - [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)：DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info · 最后更新 2026-12-30
+- [Sylinko/Everywhere](https://github.com/Sylinko/Everywhere)：On-screen aware AI assistant for your desktop. Uses current app context, multiple LLMs, and MCP tools to help you act across apps. · 最后更新 2026-12-30
 - [github/github-mcp-server](https://github.com/github/github-mcp-server)：GitHub's official MCP Server · 最后更新 2026-12-30
-- [1Panel-dev/CordysCRM](https://github.com/1Panel-dev/CordysCRM)：🔥 Cordys 是由飞致云匠心打造的新一代的开源 AI CRM 系统，深度融合信息化、数字化与智能化能力，支持私有化部署，全面保障企业数据安全与主权。 · 最后更新 2026-12-30
 - [yincongcyincong/MuseBot](https://github.com/yincongcyincong/MuseBot)：Agent for Telegram, Discord, Slack, Lark（飞书），dingding（钉钉）, 企业微信, QQ, 微信（wechat） · 最后更新 2026-12-30
-- [supermemoryai/supermemory](https://github.com/supermemoryai/supermemory)：Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era. · 最后更新 2026-12-30
 - [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat)：🐬DeepChat - A smart assistant that connects powerful AI to your personal world · 最后更新 2026-12-30
 - [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32)：XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) \| 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制） · 最后更新 2026-12-30
-- [bytedance/deer-flow](https://github.com/bytedance/deer-flow)：An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours. · 最后更新 2026-12-30
 - [modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk)：The official Go SDK for Model Context Protocol servers and clients. Maintained in collaboration with Google. · 最后更新 2026-12-30
 - [whitphx/stlite](https://github.com/whitphx/stlite)：Streamlit-Lite; In-browser Streamlit 🎈🚀 · 最后更新 2026-12-30
 - [jihe520/MathModelAgent](https://github.com/jihe520/MathModelAgent)：🤖📐专为数学建模设计的 Agent & skills ,自动完成数学建模，生成一份完整的可以直接提交的论文。 An Agent Designed for Mathematical Modeling ,Automatically complete mathmodel and generate a complete paper ready for submission. · 最后更新 2026-12-30
-- [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan)：An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作 · 最后更新 2026-12-30
-- [comet-ml/opik](https://github.com/comet-ml/opik)：Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards. · 最后更新 2026-12-30
 - [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go)：A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools. · 最后更新 2026-12-30
 - [agno-agi/agno](https://github.com/agno-agi/agno)：The proactive agent platform · 最后更新 2026-12-30
-- [docmost/docmost](https://github.com/docmost/docmost)：Docmost is an open-source collaborative wiki and documentation software. It is an open-source alternative to Confluence and Notion. · 最后更新 2026-12-30
-- [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research)： ~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all local and cloud LLMs (llama.cpp, Ollama, Google, ...). 10+ search engines - arXiv, PubMed, your private documents. Everything Local & Encrypted. · 最后更新 2026-12-30
-- [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)：Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience  · 最后更新 2026-12-30
-- [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)：Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use. · 最后更新 2026-12-30
 - [Canner/WrenAI](https://github.com/Canner/WrenAI)：GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language questions into trusted dashboards, charts, and SQL across 20+ data sources, such as BigQuery, Snowflake, PostgreSQL, ClickHouse, Amazon Redshift, Databricks and more. · 最后更新 2026-12-30
-- [PDFMathTranslate/PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate)：[EMNLP 2025 Demo] PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/MCP/Docker/Zotero · 最后更新 2026-12-30
 - [evcc-io/evcc](https://github.com/evcc-io/evcc)：smart charging ☀️🚘 · 最后更新 2026-12-30
 - [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)：利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow. · 最后更新 2026-12-30
-- [SVG-Edit/svgedit](https://github.com/SVG-Edit/svgedit)：Powerful SVG-Editor for your browser · 最后更新 2026-12-30
 - [srbhr/Resume-Matcher](https://github.com/srbhr/Resume-Matcher)：The #1 AI Harness for Building Resumes, PDFs, Cover Letters & more, locally with 100+ LLMs support. · 最后更新 2026-12-30
-- [langflow-ai/langflow](https://github.com/langflow-ai/langflow)：Langflow is a powerful tool for building and deploying AI-powered agents and workflows. · 最后更新 2026-12-30
 - [gildas-lormeau/SingleFile](https://github.com/gildas-lormeau/SingleFile)：Web Extension for saving a faithful copy of a complete web page in a single HTML file · 最后更新 2026-12-30
-- [microsoft/playwright](https://github.com/microsoft/playwright)：Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.  · 最后更新 2026-12-30
 - [guduzhixing/parallax-tool](https://github.com/guduzhixing/parallax-tool)：Yesterday's frontier tech, explained like it matters — a deep-briefing podcast generator · 最后更新 2026-12-29
 - [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope)：Build and run agents you can see, understand and trust. · 最后更新 2026-12-29
 - [Playa-Cyrene/Cyrene-Agent](https://github.com/Playa-Cyrene/Cyrene-Agent)：一款开源、基于昔涟开发的桌面 AI 智能体/An open-source desktop AI agent based on Cyrene. · 最后更新 2026-12-29
 - [leemysw/yovoice](https://github.com/leemysw/yovoice)：Open-source local AI audio & music studio for macOS & Windows. TTS, voice cloning, songs with lyrics, and multi-track scores — 100% offline, zero API fees. · 最后更新 2026-12-29
 - [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian)：MCP server for Atlassian tools (Confluence, Jira) · 最后更新 2026-12-29
 - [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)：A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables. · 最后更新 2026-12-29
-- [Sylinko/Everywhere](https://github.com/Sylinko/Everywhere)：On-screen aware AI assistant for your desktop. Uses current app context, multiple LLMs, and MCP tools to help you act across apps. · 最后更新 2026-12-29
 - [modelcontextprotocol/modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol)：Specification and documentation for the Model Context Protocol · 最后更新 2026-12-29
 - [Vanessa219/vditor](https://github.com/Vanessa219/vditor)：♏  一款浏览器端的 Markdown 编辑器，支持所见即所得（富文本）、即时渲染（类似 Typora）和分屏预览模式。An In-browser Markdown editor, support WYSIWYG (Rich Text),  Instant Rendering (Typora-like) and Split View modes. · 最后更新 2026-12-29
 - [nanbingxyz/5ire](https://github.com/nanbingxyz/5ire)：5ire is a cross-platform desktop AI assistant, MCP client. It compatible with major service providers,  supports local knowledge base and  tools via model context protocol servers . · 最后更新 2026-12-29
@@ -261,7 +262,6 @@
 - [llmware-ai/llmware](https://github.com/llmware-ai/llmware)：Unified framework for building enterprise RAG pipelines with small, specialized models · 最后更新 2026-12-27
 - [we-used-to-be/Guanmo-open](https://github.com/we-used-to-be/Guanmo-open)：观墨 · AI 原生 Markdown 阅读与编辑器 —— 专注于提升 Markdown 文档的阅读、理解与创作体验，融合沉浸式阅读、AI 辅助、本地知识库与 Agent 能力。 · 最后更新 2026-12-26
 - [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar)：⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP     架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack     等渠道智能推送。 · 最后更新 2026-12-26
-- [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector)：Deterministic testing tools for MCP servers · 最后更新 2026-12-26
 - [dromara/mayfly-go](https://github.com/dromara/mayfly-go)：Browser-based management platform of machine, database (mysql pgsql oracle sqlserver Gauss sqlite), redis(standalone sentinel cluster), mongo, Es unified management and operation platform. (web版linux(终端 文件 脚本 进程)、数据库(mysql pgsql oracle sqlserver 高斯 达梦 sqlite)、数据同步、redis(单机 哨兵 集群)、mongo、Es统一管理操作平台) · 最后更新 2026-12-26
 - [antvis/mcp-server-chart](https://github.com/antvis/mcp-server-chart)：🤖 A visualization mcp & skills contains 25+ visual charts using @antvis. Using for chart generation and data analysis. · 最后更新 2026-12-25
 - [The-Flash-7/open-note](https://github.com/The-Flash-7/open-note)：一款跨平台智能笔记 Agent 应用，支持多格式笔记、本地文本导入、媒体音视频转笔记、会议录音、实时转录、本地知识库、向量语义检索、Harness引擎、多Agent专家、强本地专业问答模式。 · 最后更新 2026-12-23
@@ -332,9 +332,9 @@
 
 ## RAG / 知识库
 
+- [codedogQBY/ReadAny](https://github.com/codedogQBY/ReadAny)：AI-powered cross-platform e-book reader with semantic search, RAG chat, local vector store, notes, TTS, and WebDAV sync. · 最后更新 2026-12-31
 - [weavon/weavon](https://github.com/weavon/weavon)：Drop-in Pandoc 3.15 replacement in safe Rust. 67 input and 86 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly. · 最后更新 2026-12-30
 - [refactoringhq/tolaria](https://github.com/refactoringhq/tolaria)：Desktop app to manage markdown knowledge bases · 最后更新 2026-12-30
-- [codedogQBY/ReadAny](https://github.com/codedogQBY/ReadAny)：AI-powered cross-platform e-book reader with semantic search, RAG chat, local vector store, notes, TTS, and WebDAV sync. · 最后更新 2026-12-30
 - [apache/answer](https://github.com/apache/answer)：A Q&A platform software for teams at any scales. Whether it's a community forum, help center, or knowledge management platform, you can always count on Apache Answer. · 最后更新 2026-12-30
 - [manticoresoftware/manticoresearch](https://github.com/manticoresoftware/manticoresearch)：Open-source search database for full-text, vector, and hybrid search with real-time indexing and SQL. · 最后更新 2026-12-30
 - [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch)：A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. · 最后更新 2026-12-29
@@ -366,26 +366,30 @@
 
 ## 图像 / 视频 / 语音
 
+- [danielgatis/rembg](https://github.com/danielgatis/rembg)：Rembg is a tool to remove images background · 最后更新 2026-12-31
+- [HoshinoSuzumi/chronoframe](https://github.com/HoshinoSuzumi/chronoframe)：Self-hosted personal gallery application with online photo management and albums, supporting Live/Motion Photos, EXIF parsing, geolocation recognition, and an explore map. · 最后更新 2026-12-31
+- [mltframework/shotcut](https://github.com/mltframework/shotcut)：cross-platform (Qt), open-source (GPLv3) video editor · 最后更新 2026-12-31
+- [mozilla-ai/llamafile](https://github.com/mozilla-ai/llamafile)：Distribute and run LLMs with a single file. · 最后更新 2026-12-31
+- [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI)：Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products. · 最后更新 2026-12-31
+- [red-data-tools/YouPlot](https://github.com/red-data-tools/YouPlot)：A command line tool that draw plots on the terminal. · 最后更新 2026-12-31
 - [LingyiChen-AI/huiyi](https://github.com/LingyiChen-AI/huiyi)：HuiYi (会译) — Free open-source offline AI meeting assistant for macOS, Windows & Android. Driver-free capture, live bilingual captions, speaker diarization, AI notes & Q&A, speak-back interpreting & free E2EE sync. · 最后更新 2026-12-30
 - [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot)：A free, open-source screenshot tool and screen recorder for Windows and macOS. Take scrolling screenshots, annotate them, and pin them above other windows. Built-in tools include offline OCR and screenshot translation. 免费开源截图工具与录屏软件，支持滚动长截图、标注和贴图，内置离线 OCR 文字识别、截图翻译等效率工具。 · 最后更新 2026-12-30
+- [Blue-B/Cueaxis](https://github.com/Blue-B/Cueaxis)：A free, local desktop app to extract subtitles (SRT) from video and translate them into any language — unlimited use, no signup, no cloud. · 最后更新 2026-12-30
 - [jianchang512/stt](https://github.com/jianchang512/stt)：Voice Recognition to Text Tool / 一个离线运行的本地音视频转字幕工具，输出json、srt字幕、纯文字格式 · 最后更新 2026-12-30
 - [QwenAudio/SenseVoice](https://github.com/QwenAudio/SenseVoice)：Open-source SenseVoiceSmall model for Mandarin, Cantonese, English, Japanese, and Korean ASR, language ID, emotion recognition, and audio event detection. · 最后更新 2026-12-30
-- [danielgatis/rembg](https://github.com/danielgatis/rembg)：Rembg is a tool to remove images background · 最后更新 2026-12-30
+- [kyutai-labs/pocket-tts](https://github.com/kyutai-labs/pocket-tts)：A TTS that fits in your CPU (and pocket) · 最后更新 2026-12-30
 - [ZeroLu/awesome-nanobanana-pro](https://github.com/ZeroLu/awesome-nanobanana-pro)：🚀 An awesome list of curated Nano Banana pro prompts and examples. Your go-to resource for mastering prompt engineering and exploring the creative potential of the Nano banana pro(Nano banana 2) AI image model. · 最后更新 2026-12-30
-- [HoshinoSuzumi/chronoframe](https://github.com/HoshinoSuzumi/chronoframe)：Self-hosted personal gallery application with online photo management and albums, supporting Live/Motion Photos, EXIF parsing, geolocation recognition, and an explore map. · 最后更新 2026-12-30
 - [QuentinFuxa/WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit)：Real-time, local speech-to-text with streaming ASR, speaker diarization, translation, and OpenAI/Deepgram-compatible APIs. · 最后更新 2026-12-30
 - [immich-app/immich](https://github.com/immich-app/immich)：High performance self-hosted photo and video management solution. · 最后更新 2026-12-30
+- [Afilmory/afilmory](https://github.com/Afilmory/afilmory)：Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer. · 最后更新 2026-12-30
 - [readest/readest](https://github.com/readest/readest)：Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to elevate your reading experience. · 最后更新 2026-12-30
 - [VoidLumi/PicImpact](https://github.com/VoidLumi/PicImpact)：自部署的摄影作品网站，支持多种功能特性。PicImpact，分享你和世界！ · 最后更新 2026-12-30
 - [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)：SwarmUI (formerly StableSwarmUI), A Modular Stable Diffusion Web-User-Interface, with an emphasis on making powertools easily accessible, high performance, and extensibility. · 最后更新 2026-12-30
 - [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily)：Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and Fireflies. https://meetily.ai · 最后更新 2026-12-30
 - [d2phap/ImageGlass](https://github.com/d2phap/ImageGlass)：🏞 A fast, open-source, modern image viewer for 90+ formats – including WEBP, GIF, SVG, AVIF, JXL, HEIC and more – built for smooth browsing across Windows, macOS, and Linux. · 最后更新 2026-12-30
 - [Huanshere/VideoLingo](https://github.com/Huanshere/VideoLingo)：Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team \| Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组 · 最后更新 2026-12-30
-- [mltframework/shotcut](https://github.com/mltframework/shotcut)：cross-platform (Qt), open-source (GPLv3) video editor · 最后更新 2026-12-30
 - [facefusion/facefusion](https://github.com/facefusion/facefusion)：Industry leading face manipulation platform · 最后更新 2026-12-30
-- [mozilla-ai/llamafile](https://github.com/mozilla-ai/llamafile)：Distribute and run LLMs with a single file. · 最后更新 2026-12-30
 - [jianchang512/pyvideotrans](https://github.com/jianchang512/pyvideotrans)：Translate the video from one language to another and embed dubbing & subtitles. · 最后更新 2026-12-30
-- [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI)：Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products. · 最后更新 2026-12-30
 - [ACAne0320/Tomoru](https://github.com/ACAne0320/Tomoru)：Live bilingual subtitles for anything your computer plays: videos, streams, games and meetings. Windows, macOS and Linux, running locally or in the cloud. · 最后更新 2026-12-29
 - [ifer47/markeron](https://github.com/ifer47/markeron)：Free, open-source screen annotation for Windows and macOS. Draw over any app, press X to click through your marks, or pin screenshots side by side. Built for live demos, teaching and screen recording. · 最后更新 2026-12-29
 - [putyy/res-downloader](https://github.com/putyy/res-downloader)：视频号、小程序、抖音、快手、小红书、直播流、m3u8、酷狗、QQ音乐等常见网络资源下载! · 最后更新 2026-12-29
@@ -397,12 +401,8 @@
 - [NickeManarin/ScreenToGif](https://github.com/NickeManarin/ScreenToGif)：🎬 ScreenToGif allows you to record a selected area of your screen, edit and save it as a gif or video. · 最后更新 2026-12-29
 - [OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/piper1-gpl)：Fast and local neural text-to-speech engine · 最后更新 2026-12-28
 - [denizsafak/abogen](https://github.com/denizsafak/abogen)：Generate audiobooks from EPUBs, PDFs and text with synchronized captions. · 最后更新 2026-12-28
-- [kyutai-labs/pocket-tts](https://github.com/kyutai-labs/pocket-tts)：A TTS that fits in your CPU (and pocket) · 最后更新 2026-12-28
-- [red-data-tools/YouPlot](https://github.com/red-data-tools/YouPlot)：A command line tool that draw plots on the terminal. · 最后更新 2026-12-28
 - [RegLance/QTranslator](https://github.com/RegLance/QTranslator)：AI Word Selection Translation Assistant using Python PyQt6 + selection_hook · 最后更新 2026-12-27
 - [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox)：SoTA open-source TTS · 最后更新 2026-12-26
-- [Blue-B/Cueaxis](https://github.com/Blue-B/Cueaxis)：A free, local desktop app to extract subtitles (SRT) from video and translate them into any language — unlimited use, no signup, no cloud. · 最后更新 2026-12-25
-- [Afilmory/afilmory](https://github.com/Afilmory/afilmory)：Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer. · 最后更新 2026-12-25
 - [xushengfeng/eSearch](https://github.com/xushengfeng/eSearch)：截屏 离线OCR 搜索翻译 以图搜图 贴图 录屏 万向滚动截屏 屏幕翻译   Screenshot  Offline OCR   Search   Translate   Search for picture   Paste the picture on the screen   Screen recorder   Omnidirectional scrolling screenshot   Screen translator  支持Windows Linux macOS · 最后更新 2026-12-25
 - [photoview/photoview](https://github.com/photoview/photoview)：Photo gallery for self-hosted personal servers · 最后更新 2026-12-25
 - [luzhenhua/echo-flow](https://github.com/luzhenhua/echo-flow)：英语音频文件在线点读，点句即读、连续播放，支持 EN / EN+CN / CN。 · 最后更新 2026-12-24
@@ -530,19 +530,19 @@
 
 ## AI 客户端 / 助手
 
+- [EthanYoQ/Pagekin](https://github.com/EthanYoQ/Pagekin)：书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel writing software for Windows and macOS. 用章节蓝图、人物时间线和伏笔追踪推进连载，支持续写、审稿和修稿。作品存在本机，模型自行配置。Pagekin (formerly AI Novel Writer) helps you plan and revise long-form fiction and web novels. Bring your own model. 觉得有用请点右上角 ⭐ Star。If it helps, please star the repo. · 最后更新 2026-12-31
+- [openclaw/openclaw](https://github.com/openclaw/openclaw)：The AI that really does things. Any OS. Any Platform. The lobster way. 🦞  · 最后更新 2026-12-31
+- [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit)：Rust GUI components for building fantastic cross-platform desktop application by using GPUI. · 最后更新 2026-12-31
+- [xpipe-io/xpipe](https://github.com/xpipe-io/xpipe)：Access your entire server infrastructure from your local desktop · 最后更新 2026-12-31
 - [CNVioletTech/VioletTerm](https://github.com/CNVioletTech/VioletTerm)：Cross-platform open-source SSH / SFTP / Telnet / Serial / RDP desktop client built with Rust + GPUI · 最后更新 2026-12-30
-- [EthanYoQ/Pagekin](https://github.com/EthanYoQ/Pagekin)：书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel writing software for Windows and macOS. 用章节蓝图、人物时间线和伏笔追踪推进连载，支持续写、审稿和修稿。作品存在本机，模型自行配置。Pagekin (formerly AI Novel Writer) helps you plan and revise long-form fiction and web novels. Bring your own model. 觉得有用请点右上角 ⭐ Star。If it helps, please star the repo. · 最后更新 2026-12-30
 - [Ciao1019/ArcMD](https://github.com/Ciao1019/ArcMD)：Proof that native MyGo apps can be works of art. ArcMD is an open-source Markdown editor delivering 120Hz fluid responsiveness—bringing Arc-inspired elegance and seamless performance to local writing. · 最后更新 2026-12-30
 - [flet-dev/flet](https://github.com/flet-dev/flet)：Build realtime web, mobile and desktop apps in Python only. No frontend experience required. · 最后更新 2026-12-30
 - [tentenco/awesome-geo](https://github.com/tentenco/awesome-geo)：Everything you need to know about Generative engine optimisation (GEO) & AI SEO. DOMINATE AI SEARCH RESULTS Future-proof your business with expert Generative Engine Optimization (GEO). Get discovered by ChatGPT, Gemini, and other AI platforms when your customers ask questions. · 最后更新 2026-12-30
 - [sjjian/openhare](https://github.com/sjjian/openhare)：AI-powered desktop SQL client. Cross-platform. Built with Flutter. · 最后更新 2026-12-30
-- [openclaw/openclaw](https://github.com/openclaw/openclaw)：The AI that really does things. Any OS. Any Platform. The lobster way. 🦞  · 最后更新 2026-12-30
-- [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit)：Rust GUI components for building fantastic cross-platform desktop application by using GPUI. · 最后更新 2026-12-30
 - [mountain-loop/yaak](https://github.com/mountain-loop/yaak)：The most intuitive desktop API client. Organize and execute REST, GraphQL, WebSockets, Server Sent Events, and gRPC 🦬 · 最后更新 2026-12-30
 - [drl990114/MarkFlowy](https://github.com/drl990114/MarkFlowy)：A high-performance, local-first Markdown editor and general-purpose text editor for Windows, macOS, and Linux, with WYSIWYG and Markdown source editing. · 最后更新 2026-12-30
 - [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)：Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia · 最后更新 2026-12-30
 - [tw93/Pake](https://github.com/tw93/Pake)：Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux. · 最后更新 2026-12-30
-- [xpipe-io/xpipe](https://github.com/xpipe-io/xpipe)：Access your entire server infrastructure from your local desktop · 最后更新 2026-12-30
 - [openai/openai-cookbook](https://github.com/openai/openai-cookbook)：Examples and guides for using the OpenAI API · 最后更新 2026-12-30
 - [BlueMatthew/WechatExporter](https://github.com/BlueMatthew/WechatExporter)：Wechat Chat History Exporter 微信聊天记录导出备份程序 · 最后更新 2026-12-30
 - [Gridea-Pro/gridea-pro](https://github.com/Gridea-Pro/gridea-pro)：Gridea Pro 是一款开源的桌面端静态博客写作客户端，由 Eliauk 创建并维护，是 Gridea 的现代化重写版本。An open-source desktop client for writing static blogs, created and maintained by Eliauk as a modern rewrite of Gridea. · 最后更新 2026-12-29
@@ -575,13 +575,13 @@
 ## AI / LLM 工具
 
 - [wm94i/Work-Review](https://github.com/wm94i/Work-Review)： Automatically tracks which apps you used, which websites you visited, and how much time you spent in each app throughout the day. · 最后更新 2026-12-30
+- [luminal-ai/luminal](https://github.com/luminal-ai/luminal)：Inference at the speed of light. · 最后更新 2026-12-30
 - [microsoft/data-formulator](https://github.com/microsoft/data-formulator)：🪄 Data Formulator is an interactive AI-powered data analysis system makes it easy to connect, explore and visualize data. · 最后更新 2026-12-29
 - [Anxcye/anx-reader](https://github.com/Anxcye/anx-reader)：Featuring powerful AI capabilities and supporting various e-book formats, it makes reading smarter and more focused.  · 最后更新 2026-12-29
 - [confident-ai/deepeval](https://github.com/confident-ai/deepeval)：The LLM Evaluation Framework · 最后更新 2026-12-29
 - [nicejade/gpt-wordbook](https://github.com/nicejade/gpt-wordbook)：智析单词书（GPT-Wordbook）是由 AI 赋能的智能英语词汇学习平台，通过 GPT 模型自动生成深度词汇解析内容，帮助学习者从词义、例句、词根词缀、文化背景到助记技巧全面理解单词，而不是简单记忆。项目以 Astro 静态网站 + GPT 内容生成 为核心架构，兼顾性能、可扩展性，是英语学习者、考试备考者和教育者的利器。 https://word.lovejade.cn . · 最后更新 2026-12-26
 - [yenche123/liubai](https://github.com/yenche123/liubai)：Supercharge yourself! · 最后更新 2026-12-25
 - [kevinraymond/florilegium](https://github.com/kevinraymond/florilegium)：Procedurally generated Delft-blue page margins for LuaLaTeX, with plants, visitors, shells and Gothic tracery sampled from genomes, and a TikZ library that draws them in pure TikZ under pdfLaTeX. · 最后更新 2026-12-23
-- [luminal-ai/luminal](https://github.com/luminal-ai/luminal)：Inference at the speed of light. · 最后更新 2026-12-22
 - [star7th/link-ai](https://github.com/star7th/link-ai)：保护每一次 AI 调用的隐私安全 — 面向企业和个人的大模型安全接入网关 · 最后更新 2026-12-18
 - [jingyaogong/minimind](https://github.com/jingyaogong/minimind)：🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. · 最后更新 2026-12-17
 - [treeleaves30760/Markdown_PPT_Converter](https://github.com/treeleaves30760/Markdown_PPT_Converter)：Help you create ppt by LLM generated Markdown · 最后更新 2026-12-16
@@ -638,8 +638,8 @@
 
 ## 数据库 / 运维
 
+- [tinyauthapp/tinyauth](https://github.com/tinyauthapp/tinyauth)：The tiniest OpenID Certified™ authorization and authentication server you have ever seen. · 最后更新 2026-12-31
 - [engigu/baihu-panel](https://github.com/engigu/baihu-panel)：🐯轻量级定时任务管理系统，支持 Python, Node.js, Go, Rust, PHP 等所有主流语言的动态安装与多版本切换,，Docker/Compose 即用。A lightweight, high-performance cron panel built with Go & Vue 3. · 最后更新 2026-12-30
-- [tinyauthapp/tinyauth](https://github.com/tinyauthapp/tinyauth)：The tiniest OpenID Certified™ authorization and authentication server you have ever seen. · 最后更新 2026-12-30
 - [apache/devlake](https://github.com/apache/devlake)：Apache DevLake is an open-source dev data platform to ingest, analyze, and visualize the fragmented data from DevOps tools, extracting insights for engineering excellence, developer experience, and community growth. · 最后更新 2026-12-30
 - [beekeeper-studio/beekeeper-studio](https://github.com/beekeeper-studio/beekeeper-studio)：Modern and easy to use database GUI & SQL client for MySQL, Postgres, SQLite, SQL Server, ClickHouse, and more. Linux, MacOS, and Windows. · 最后更新 2026-12-30
 - [winsiderss/systeminformer](https://github.com/winsiderss/systeminformer)：A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware. Brought to you by Winsider Seminars & Solutions, Inc. @ https://windows-internals.com · 最后更新 2026-12-29
@@ -667,11 +667,11 @@
 - [Tencent/tdesign-miniprogram](https://github.com/Tencent/tdesign-miniprogram)：Wechat MiniProgram and Uniapp UI components lib for TDesign · 最后更新 2026-12-30
 - [fyne-io/fyne](https://github.com/fyne-io/fyne)：Cross platform GUI toolkit in Go inspired by Material Design · 最后更新 2026-12-30
 - [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit)：simple terminal UI for git commands · 最后更新 2026-12-30
+- [ly525/luban-h5](https://github.com/ly525/luban-h5)：[WIP]en: web design tool \|\| mobile page builder/editor \|\| mini webflow for mobile page. zh: 类似易企秀的H5制作、建站工具、可视化搭建系统. · 最后更新 2026-12-30
 - [penpot/penpot](https://github.com/penpot/penpot)：Penpot: The open-source design platform for Product teams that need scalable collaboration. · 最后更新 2026-12-30
 - [chipsalliance/chisel](https://github.com/chipsalliance/chisel)：Chisel: A Modern Hardware Design Language · 最后更新 2026-12-28
 - [guokaigdg/naive-icons](https://github.com/guokaigdg/naive-icons)：A library of hand-drawn SVG icons in a naive folk art style  手绘 naive folk art 风格的 SVG 图标库 · 最后更新 2026-12-27
 - [simple-icons/simple-icons](https://github.com/simple-icons/simple-icons)：SVG icons for popular brands · 最后更新 2026-12-27
-- [ly525/luban-h5](https://github.com/ly525/luban-h5)：[WIP]en: web design tool \|\| mobile page builder/editor \|\| mini webflow for mobile page. zh: 类似易企秀的H5制作、建站工具、可视化搭建系统. · 最后更新 2026-12-27
 - [fernandreu/office-ribbonx-editor](https://github.com/fernandreu/office-ribbonx-editor)：An overhauled fork of the original Custom UI Editor for Microsoft Office, built with WPF · 最后更新 2026-12-21
 - [SeanWong17/building-sunlight-simulator](https://github.com/SeanWong17/building-sunlight-simulator)：纯前端楼盘采光模拟工具链：规划图标注 → 3D 阴影可视化 \| Frontend-only building sunlight simulator: plan annotation to 3D shadow visualization · 最后更新 2026-09-23
 - [nuejs/nue](https://github.com/nuejs/nue)：Fastest way to build modern websites · 最后更新 2026-02-17
@@ -683,20 +683,20 @@
 
 ## 工具 / 效率
 
+- [caol64/omni-article-markdown](https://github.com/caol64/omni-article-markdown)：墨探 - 轻松将网页文章转换为 Markdown 格式的 CLI 工具。 Turn any web article into clean Markdown via CLI · 最后更新 2026-12-31
+- [imzbf/md-editor-v3](https://github.com/imzbf/md-editor-v3)：Markdown editor for vue3, developed in jsx and typescript, dark theme、beautify content by prettier、render articles directly、paste or clip the picture and upload it... · 最后更新 2026-12-31
+- [Worklenz/worklenz](https://github.com/Worklenz/worklenz)：All in one project management tool for efficient teams · 最后更新 2026-12-31
 - [nyblnet/bento](https://github.com/nyblnet/bento)：Bento, the office suite that fits in a file · 最后更新 2026-12-30
 - [openclaw/clawhub](https://github.com/openclaw/clawhub)：Skill + Plugin Registry for OpenClaw · 最后更新 2026-12-30
-- [imzbf/md-editor-v3](https://github.com/imzbf/md-editor-v3)：Markdown editor for vue3, developed in jsx and typescript, dark theme、beautify content by prettier、render articles directly、paste or clip the picture and upload it... · 最后更新 2026-12-30
-- [Worklenz/worklenz](https://github.com/Worklenz/worklenz)：All in one project management tool for efficient teams · 最后更新 2026-12-30
 - [ViggoZ/producthunt-daily-hot](https://github.com/ViggoZ/producthunt-daily-hot)：自动生成每日Product Hunt热门产品中文榜单，基于GitHub Actions自动提交Markdown文件 · 最后更新 2026-12-30
+- [lissy93/web-check](https://github.com/lissy93/web-check)：🕵️‍♂️ All-in-one OSINT tool for analysing any website · 最后更新 2026-12-30
 - [d2lang/d2](https://github.com/d2lang/d2)：D2 is a modern diagram scripting language that turns text to diagrams. · 最后更新 2026-12-30
 - [bee-san/Ciphey](https://github.com/bee-san/Ciphey)：⚡ Automatically decrypt encryptions without knowing the key or cipher, decode encodings, and crack hashes ⚡ · 最后更新 2026-12-29
 - [tenngoxars/WeMD](https://github.com/tenngoxars/WeMD)：更优雅的 Markdown 公众号编辑器 · 最后更新 2026-12-29
 - [slidevjs/slidev](https://github.com/slidevjs/slidev)：Presentation Slides for Developers · 最后更新 2026-12-29
-- [lissy93/web-check](https://github.com/lissy93/web-check)：🕵️‍♂️ All-in-one OSINT tool for analysing any website · 最后更新 2026-12-28
 - [guchangan1/All-Defense-Tool](https://github.com/guchangan1/All-Defense-Tool)：本项目集成了全网优秀的攻防武器工具项目，包含自动化利用，子域名、目录扫描、端口扫描等信息收集工具，各大中间件、cms、OA漏洞利用工具，爆破工具、内网横向、免杀、社工钓鱼以及应急响应、甲方安全资料等其他安全攻防资料。 · 最后更新 2026-12-28
 - [junegunn/fzf](https://github.com/junegunn/fzf)：:cherry_blossom: A command-line fuzzy finder · 最后更新 2026-12-27
 - [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor)：Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices. · 最后更新 2026-12-26
-- [caol64/omni-article-markdown](https://github.com/caol64/omni-article-markdown)：墨探 - 轻松将网页文章转换为 Markdown 格式的 CLI 工具。 Turn any web article into clean Markdown via CLI · 最后更新 2026-12-26
 - [maschek/imgmap](https://github.com/maschek/imgmap)：Javascript based imagemap editor · 最后更新 2026-12-25
 - [ghost-him/ZeroLaunch-rs](https://github.com/ghost-him/ZeroLaunch-rs)：🚀 A lightning‑fast, privacy‑first Windows smart launcher that excels at Pinyin and fuzzy matching — typo‑tolerant and instant. Built with Rust + Tauri + Vue! 🚀一款极速、隐私优先的 Windows 智能启动器，精通拼音与模糊匹配，错字搜词秒速直达。基于 Rust + Tauri + Vue 构建！ · 最后更新 2026-12-24
 - [huangcs427/enjoy-git-release](https://github.com/huangcs427/enjoy-git-release)：A modern Git client tool with an intuitive user interface, built with Electron, Vue3, and TypeScript. · 最后更新 2026-12-24
@@ -730,20 +730,20 @@
 
 ## 前端 / Web
 
+- [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers)：Model Context Protocol Reference Servers · 最后更新 2026-12-31
+- [formbricks/formbricks](https://github.com/formbricks/formbricks)：The Open Source Qualtrics Alternative · 最后更新 2026-12-31
+- [r0x0r/pywebview](https://github.com/r0x0r/pywebview)：Build GUI for your Python program with JavaScript, HTML, and CSS · 最后更新 2026-12-30
 - [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly)：Create polished demo videos without editing skills. Mac/Windows/Linux · 最后更新 2026-12-30
 - [agalwood/Motrix](https://github.com/agalwood/Motrix)：A full-featured download manager. · 最后更新 2026-12-30
 - [withastro/starlight](https://github.com/withastro/starlight)：🌟 Build beautiful, accessible, high-performance documentation websites with Astro · 最后更新 2026-12-30
 - [cunyu1943/weekly](https://github.com/cunyu1943/weekly)：📰 村雨遥的好物周刊，记录每周看到的有价值的信息，主要针对计算机领域（软件、资源、插件、项目、网站），每周五发布。 · 最后更新 2026-12-30
+- [ishubin/schemio](https://github.com/ishubin/schemio)：Web based diagramming app that lets you build interactive diagrams and prototypes · 最后更新 2026-12-30
 - [balena-io/etcher](https://github.com/balena-io/etcher)：Flash OS images to SD cards & USB drives, safely and easily. · 最后更新 2026-12-30
 - [markmap/markmap](https://github.com/markmap/markmap)：Build mindmaps with plain text · 最后更新 2026-12-30
-- [formbricks/formbricks](https://github.com/formbricks/formbricks)：The Open Source Qualtrics Alternative · 最后更新 2026-12-30
-- [r0x0r/pywebview](https://github.com/r0x0r/pywebview)：Build GUI for your Python program with JavaScript, HTML, and CSS · 最后更新 2026-12-29
 - [gusibi/MoliTodo](https://github.com/gusibi/MoliTodo)：一款常驻在桌面边缘的悬浮式待办事项应用，旨在提供最快速的任务查看和添加体验。 · 最后更新 2026-12-28
 - [nusr/excel](https://github.com/nusr/excel)：Online Collaboration Excel · 最后更新 2026-12-28
-- [ishubin/schemio](https://github.com/ishubin/schemio)：Web based diagramming app that lets you build interactive diagrams and prototypes · 最后更新 2026-12-28
 - [winterx/color4bg.js](https://github.com/winterx/color4bg.js)：Cool colorful backgrounds, generated by JS · 最后更新 2026-12-28
 - [wechat-miniprogram/miniprogram-demo](https://github.com/wechat-miniprogram/miniprogram-demo)：微信小程序组件 / API / 云开发示例 · 最后更新 2026-12-28
-- [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers)：Model Context Protocol Reference Servers · 最后更新 2026-12-26
 - [TonyJiangWJ/Ant-Forest](https://github.com/TonyJiangWJ/Ant-Forest)：基于AutoJS的蚂蚁森林收能量脚本 · 最后更新 2026-12-26
 - [cfour-hi/gitstars](https://github.com/cfour-hi/gitstars)：Github Starred Repositories Manager · 最后更新 2026-12-24
 - [hovancik/stretchly](https://github.com/hovancik/stretchly)：The break time reminder app · 最后更新 2026-12-24
@@ -822,7 +822,7 @@
 
 ## Python / 数据
 
-- [frappe/erpnext](https://github.com/frappe/erpnext)：Free and Open Source Enterprise Resource Planning (ERP) · 最后更新 2026-12-30
+- [frappe/erpnext](https://github.com/frappe/erpnext)：Free and Open Source Enterprise Resource Planning (ERP) · 最后更新 2026-12-31
 - [pallets-eco/flask-admin](https://github.com/pallets-eco/flask-admin)：Simple and extensible administrative interface framework for Flask · 最后更新 2026-12-30
 - [bndr/pipreqs](https://github.com/bndr/pipreqs)：pipreqs - Generate pip requirements.txt file based on imports of any project. Looking for maintainers to move this project forward. · 最后更新 2026-12-28
 - [zhtyyx/ioe](https://github.com/zhtyyx/ioe)：One-Stop Retail Inventory Solution · 最后更新 2026-12-26
@@ -866,8 +866,8 @@
 
 ## 其他
 
+- [talebook/talebook](https://github.com/talebook/talebook)：一个简单好用的个人书库 · 最后更新 2026-12-31
 - [okalachev/flix](https://github.com/okalachev/flix)：Making an ESP32-based quadcopter from scratch · 最后更新 2026-12-30
-- [talebook/talebook](https://github.com/talebook/talebook)：一个简单好用的个人书库 · 最后更新 2026-12-30
 - [github/choosealicense.com](https://github.com/github/choosealicense.com)：A site to provide non-judgmental guidance on choosing a license for your open source project · 最后更新 2026-12-27
 - [goldendict/goldendict](https://github.com/goldendict/goldendict)：A feature-rich dictionary lookup program, supporting multiple dictionary formats (StarDict/Babylon/Lingvo/Dictd) and online dictionaries, featuring perfect article rendering with the complete markup, illustrations and other content retained, and allowing you to type in words without any accents or correct case. · 最后更新 2026-12-24
 - [advancejar/NewYorker2026](https://github.com/advancejar/NewYorker2026)：由于服务器原因，2026年12月开始在公众号：EngAPi英语接口更新。 · 最后更新 2026-12-04
